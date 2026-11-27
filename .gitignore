@@ -1,0 +1,9 @@
+# never push the target's data or cracking material
+loot/
+*.pdf
+!report/*.pdf
+hashes*.txt
+*.hash
+*.pot
+wordlists/
+*.zip
