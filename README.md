@@ -135,7 +135,3 @@ The target was set up by Networkwalks for this project, and the client gave writ
 - [OWASP: SQL Injection](https://owasp.org/www-community/attacks/SQL_Injection)
 - [Networkwalks](https://networkwalks.com/)
 
-## Author
-
-**Isa** · Networkwalks Cybersecurity Internship 2026 · Batch B084 · Week 4
-GitHub: [IDAC1899](https://github.com/IDAC1899) · LinkedIn: [isa-al-daaysi](https://www.linkedin.com/in/isa-al-daaysi/)
